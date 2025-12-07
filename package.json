@@ -1,0 +1,26 @@
+{
+  "name": "qa-automation",
+  "version": "1.0.0",
+  "description": "Production-like QA Automation framework for UI, API, performance and security testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buria4ok/qa-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/buria4ok/qa-automation/issues"
+  },
+  "homepage": "https://github.com/buria4ok/qa-automation#readme",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
